@@ -6,7 +6,6 @@ Welcome to the Javascript wiki!
 		for(key in obj) {
 			str +=key+" = "+obj[key]+"\n";
 		}
-		
 		alert(str);
 		return;
 	}
